@@ -59,11 +59,11 @@ func init() {
 	rootCmd.PersistentFlags().String("apikey", "", "Redmine server API key.")
 	rootCmd.PersistentFlags().Bool("readonly", true, "HTTP GET method only.")
 
-	viper.BindPFlag("url", rootCmd.PersistentFlags().Lookup("url"))
-	viper.BindPFlag("user", rootCmd.PersistentFlags().Lookup("user"))
-	viper.BindPFlag("password", rootCmd.PersistentFlags().Lookup("password"))
-	viper.BindPFlag("apikey", rootCmd.PersistentFlags().Lookup("apikey"))
-	viper.BindPFlag("readonly", rootCmd.PersistentFlags().Lookup("readonly"))
+	_ = viper.BindPFlag("url", rootCmd.PersistentFlags().Lookup("url"))
+	_ = viper.BindPFlag("user", rootCmd.PersistentFlags().Lookup("user"))
+	_ = viper.BindPFlag("password", rootCmd.PersistentFlags().Lookup("password"))
+	_ = viper.BindPFlag("apikey", rootCmd.PersistentFlags().Lookup("apikey"))
+	_ = viper.BindPFlag("readonly", rootCmd.PersistentFlags().Lookup("readonly"))
 }
 
 func initConfig() {
